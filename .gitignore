@@ -1,0 +1,12 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Generated output (re-create with: python3 resize_images.py)
+ready-images/*
+!ready-images/.gitkeep
